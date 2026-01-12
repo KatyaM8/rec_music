@@ -1,0 +1,40 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+.env
+
+# =========================
+# IDE / OS
+# =========================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# =========================
+# Data (НЕ коммитим датасет и результаты)
+# =========================
+data/raw/
+data/processed/
+
+# но оставим папки в репо через .gitkeep (создадим ниже)
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/.gitkeep
+
+# =========================
+# Большие файлы и артефакты
+# =========================
+*.mp3
+*.wav
+*.flac
+*.parquet
+
+# локальные индексы/кэши
+data/processed/available_audio_index.csv
